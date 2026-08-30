@@ -1,0 +1,79 @@
+:root{
+  --restaurant-accent:#c0392b;
+  --travel-accent:#0066cc;
+  --hero-overlay: rgba(0,0,0,0.45);
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html,body{height:100%;margin:0;font-family:var(--font-sans);color:#222}
+
+/* Page background: place the provided restaurant image at images/restaurant-bg.jpg */
+body{
+  background-image: url('images/restaurant-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* HERO */
+.hero{
+  min-height:60vh;
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  text-align:center;
+}
+.hero-overlay{background:var(--hero-overlay);padding:3rem;border-radius:0.5rem}
+.restaurant-hero{background:transparent}
+.travel-hero{background-image:url('https://source.unsplash.com/1600x900/?scenic,travel');}
+
+/* Buttons & accents */
+.accent-btn{background:var(--restaurant-accent);border:none}
+.accent-btn:hover{opacity:.95}
+
+/* Typography helpers */
+.small-muted{font-size:.9rem;color:#6c757d}
+
+/* Cards */
+.card-price{font-weight:700;color:var(--restaurant-accent)}
+.card .card-img-top{object-fit:cover;height:220px}
+
+/* Forms */
+form .form-label{font-weight:600}
+
+/* Travel-specific tweaks */
+.travel-hero .hero-overlay{background:rgba(0,51,102,0.45)}
+
+/* Responsive adjustments */
+@media (max-width:992px){
+  .card .card-img-top{height:200px}
+}
+@media (max-width:576px){
+  .hero{min-height:40vh}
+  .hero-overlay{padding:1.25rem}
+  .card .card-img-top{height:160px}
+}
+
+/* Small UI polish */
+.navbar-brand{font-weight:700}
+.btn-outline-secondary{border-color:#ddd}
+.btn-outline-secondary:hover{background:#f8f9fa}
+
+.container h2{margin-top:0}
+
+/* Navbar polish */
+.navbar{box-shadow:0 2px 6px rgba(0,0,0,0.08)}
+.navbar .navbar-brand img{box-shadow:0 2px 6px rgba(0,0,0,0.12)}
+
+/* Card hover effect */
+.card:hover{transform:translateY(-6px);transition:transform .18s ease}
+
+/* Subtle backdrop for main container so content reads over background */
+main.container{background:rgba(255,255,255,0.85);backdrop-filter:blur(6px);border-radius:8px;padding:2rem}
+
+/* Footer tweaks */
+footer.bg-light{background:rgba(255,255,255,0.9)}
+
